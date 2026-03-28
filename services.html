@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Services | Dreams Unfold Events - Wedding & Event Planning Indore</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4d0085",
+                        "primary-light": "#7c3aed",
+                        "background-light": "#f7f5f8",
+                        "background-dark": "#1b0f23",
+                        "gold": "#d4af37",
+                    },
+                    fontFamily: {
+                        "sans": ["Montserrat", "sans-serif"],
+                        "display": ["Inter", "sans-serif"],
+                        "montserrat": ["Montserrat", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                    animation: {
+                        "float": "float 6s ease-in-out infinite",
+                        "fade-in-up": "fadeInUp 0.8s ease-out forwards",
+                        "slide-in-left": "slideInLeft 0.8s ease-out forwards",
+                        "slide-in-right": "slideInRight 0.8s ease-out forwards",
+                    },
+                    keyframes: {
+                        float: {
+                            "0%, 100%": { transform: "translateY(0px)" },
+                            "50%": { transform: "translateY(-20px)" },
+                        },
+                        fadeInUp: {
+                            "0%": { opacity: "0", transform: "translateY(30px)" },
+                            "100%": { opacity: "1", transform: "translateY(0)" },
+                        },
+                        slideInLeft: {
+                            "0%": { opacity: "0", transform: "translateX(-50px)" },
+                            "100%": { opacity: "1", transform: "translateX(0)" },
+                        },
+                        slideInRight: {
+                            "0%": { opacity: "0", transform: "translateX(50px)" },
+                            "100%": { opacity: "1", transform: "translateX(0)" },
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .check-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(77, 0, 133, 0.15);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #4d0085 0%, #7c3aed 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .image-hover {
+            overflow: hidden;
+        }
+        .image-hover img {
+            transition: transform 0.5s ease;
+        }
+        .image-hover:hover img {
+            transform: scale(1.1);
+        }
+        
+        /* FAQ Accordion Transitions */
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, opacity 0.3s ease-out, margin-top 0.3s ease-out;
+            opacity: 0;
+            margin-top: 0;
+        }
+        .faq-item.open .faq-answer {
+            max-height: 500px;
+            opacity: 1;
+            margin-top: 0.75rem;
+        }
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+        .faq-item.open .faq-icon {
+            transform: rotate(180deg);
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(77, 0, 133, 0.1) 0%, transparent 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            border-radius: inherit;
+        }
+        .service-card:hover::before {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden">
+
+<header class="sticky top-0 z-50 w-full border-b border-primary/10 bg-white/80 backdrop-blur-md dark:bg-background-dark/80 dark:border-primary/20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex items-center gap-2">
+<div class="bg-primary p-1.5 rounded-lg text-white">
+<span class="material-symbols-outlined text-2xl">event_seat</span>
+</div>
+<span class="text-2xl font-black font-montserrat tracking-tight text-primary">DREAMS<span class="text-slate-800 dark:text-slate-200">UNFOLD</span></span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="services.html">Services</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="portfolio.html">Portfolio</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="contact.html">Contact Us</a>
+</nav>
+<div class="flex items-center gap-4">
+<a href="contact.html" class="hidden md:flex bg-primary text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
+    Book Consultation
+</a>
+<button id="mob-toggle" class="md:hidden text-slate-900 dark:text-slate-100 p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+
+<div id="mob-menu" class="fixed top-0 left-0 w-full bg-background-dark z-[100] flex flex-col items-center justify-center transition-transform duration-500 transform -translate-y-full border-b border-primary/20 shadow-2xl py-10 rounded-b-3xl">
+    <button id="mob-close" class="absolute top-6 right-6 text-white p-2">
+        <span class="material-symbols-outlined text-3xl">close</span>
+    </button>
+    <nav class="flex flex-col gap-6 text-center w-full">
+        <a href="index.html" class="mob-link text-2xl font-semibold text-white hover:text-primary font-montserrat transition-colors">Home</a>
+        <a href="services.html" class="mob-link text-2xl font-bold text-primary font-montserrat transition-colors">Services</a>
+        <a href="portfolio.html" class="mob-link text-2xl font-semibold text-white hover:text-primary font-montserrat transition-colors">Portfolio</a>
+        <a href="contact.html" class="mob-link text-2xl font-semibold text-white hover:text-primary font-montserrat transition-colors">Contact Us</a>
+    </nav>
+</div>
+
+<main class="max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
+<section class="mb-16 text-center md:text-left relative overflow-hidden">
+<div class="absolute inset-0 opacity-5 pointer-events-none">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-primary rounded-full blur-[100px]"></div>
+</div>
+<div class="relative z-10">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full mb-6 reveal">
+    <span class="material-symbols-outlined text-primary text-sm">stars</span>
+    <span class="text-sm font-semibold text-primary">Premium Event Services Since 2018</span>
+</div>
+<h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 dark:text-white mb-6 tracking-tight reveal">Our Service <span class="gradient-text">Frameworks</span></h1>
+<p class="text-lg md:text-xl text-slate-500 dark:text-slate-400 max-w-3xl font-medium reveal">
+                Comprehensive solutions engineered for your perfect event. We transform your vision into reality with precision, creativity, and unmatched dedication.
+            </p>
+</div>
+</section>
+
+<section class="mb-24">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="service-card relative bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-8 rounded-2xl hover:border-primary hover:shadow-xl transition-all hover-lift reveal">
+            <div class="bg-primary/10 w-14 h-14 rounded-xl flex items-center justify-center mb-6">
+                <span class="material-symbols-outlined text-primary text-3xl">design_services</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-slate-900 dark:text-white">Wedding Planning</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                Complete turnkey wedding planning from mehendi to reception. We handle every detail including venue selection, theme design, decor, catering coordination, and guest management.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-500 dark:text-slate-400">
+                <li class="flex items-center gap-2"><i class="fas fa-check text-primary text-xs"></i> Complete Event Coordination</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-primary text-xs"></i> Theme & Decor Design</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-primary text-xs"></i> Vendor Management</li>
+            </ul>
+        </div>
+        
+        <div class="service-card relative bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-8 rounded-2xl hover:border-primary hover:shadow-xl transition-all hover-lift reveal">
+            <div class="bg-primary/10 w-14 h-14 rounded-xl flex items-center justify-center mb-6">
+                <span class="material-symbols-outlined text-primary text-3xl">palette</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-slate-900 dark:text-white">Creative Decor</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                Stunning decor designs that bring your vision to life. From traditional to contemporary themes, floral arrangements to lighting design, we create magical settings.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-500 dark:text-slate-400">
+                <li class="flex items-center gap-2"><i class="fas fa-check text-primary text-xs"></i> Floral Arrangements</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-primary text-xs"></i> Stage & Mandap Setup</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-primary text-xs"></i> Lighting & Ambiance</li>
+            </ul>
+        </div>
+
+        <div class="service-card relative bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-8 rounded-2xl hover:border-primary hover:shadow-xl transition-all hover-lift reveal">
+            <div class="bg-primary/10 w-14 h-14 rounded-xl flex items-center justify-center mb-6">
+                <span class="material-symbols-outlined text-primary text-3xl">event_available</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-slate-900 dark:text-white">Event Management</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                Professional event coordination ensuring seamless execution. Birthday parties, corporate events, social gatherings—we handle it all with precision and care.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-500 dark:text-slate-400">
+                <li class="flex items-center gap-2"><i class="fas fa-check text-primary text-xs"></i> On-site Management</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-primary text-xs"></i> Timeline Coordination</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-primary text-xs"></i> Guest Services</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="mb-24">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="reveal">
+    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-6">Premium Quality, <span class="gradient-text">Affordable Prices</span></h2>
+    <p class="text-slate-600 dark:text-slate-400 text-lg mb-8 leading-relaxed">
+        At Dreams Unfold Events, we believe everyone deserves a magical celebration. Our team works within your budget to deliver premium quality that exceeds expectations without breaking the bank.
+    </p>
+    <div class="space-y-6">
+        <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-primary">verified</span>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-900 dark:text-white mb-1">Quality Assurance</h4>
+                <p class="text-slate-600 dark:text-slate-400 text-sm">High-quality materials and execution with attention to every detail.</p>
+            </div>
+        </div>
+        <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-primary">schedule</span>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-900 dark:text-white mb-1">On-Time Delivery</h4>
+                <p class="text-slate-600 dark:text-slate-400 text-sm">We understand the importance of punctuality. Every event starts on time.</p>
+            </div>
+        </div>
+        <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-primary">savings</span>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-900 dark:text-white mb-1">Budget Friendly</h4>
+                <p class="text-slate-600 dark:text-slate-400 text-sm">Flexible packages designed to fit various budgets without compromising quality.</p>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="grid grid-cols-2 gap-4 reveal">
+    <div class="image-hover rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://cdn.jsdelivr.net/gh/Kolparker/Dreams-unfold-events-indore@main/du13.webp" alt="Dreams Unfold Events Service" class="w-full h-48 object-cover" width="400" height="192" loading="lazy"/>
+    </div>
+    <div class="image-hover rounded-2xl overflow-hidden shadow-lg mt-8">
+        <img src="https://cdn.jsdelivr.net/gh/Kolparker/Dreams-unfold-events-indore@main/du12.webp" alt="Dreams Unfold Events Decoration" class="w-full h-48 object-cover" width="400" height="192" loading="lazy"/>
+    </div>
+    <div class="image-hover rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://cdn.jsdelivr.net/gh/Kolparker/Dreams-unfold-events-indore@main/du11.webp" alt="Dreams Unfold Events Setup" class="w-full h-48 object-cover" width="400" height="192" loading="lazy"/>
+    </div>
+    <div class="image-hover rounded-2xl overflow-hidden shadow-lg mt-8">
+        <img src="https://cdn.jsdelivr.net/gh/Kolparker/Dreams-unfold-events-indore@main/du10.webp" alt="Dreams Unfold Events Design" class="w-full h-48 object-cover" width="400" height="192" loading="lazy"/>
+    </div>
+</div>
+</div>
+</section>
+
+<section class="mb-24">
+<h2 class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-12 text-center reveal">The Dreams Unfold <span class="gradient-text">Execution Roadmap</span></h2>
+<div class="max-w-4xl mx-auto space-y-8 relative">
+<div class="absolute left-6 md:left-8 top-4 bottom-4 w-0.5 bg-gradient-to-b from-primary to-gold"></div>
+<div class="flex gap-6 md:gap-8 relative reveal">
+<div class="z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-primary text-white font-bold shadow-xl text-xl">1</div>
+<div class="flex-1 bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-800">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Discovery & Consultation</h3>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">We begin with understanding your vision, preferences, and budget. Our team visits your venue (if needed) and discusses every detail to align our services with your expectations.</p>
+</div>
+</div>
+<div class="flex gap-6 md:gap-8 relative reveal">
+<div class="z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-primary text-white font-bold shadow-xl text-xl">2</div>
+<div class="flex-1 bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-800">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Blueprint & Design</h3>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">Our creative team develops a comprehensive plan including theme concepts, color schemes, decor layouts, and vendor requirements tailored to your event.</p>
+</div>
+</div>
+<div class="flex gap-6 md:gap-8 relative reveal">
+<div class="z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-primary text-white font-bold shadow-xl text-xl">3</div>
+<div class="flex-1 bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-800">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Vendor Coordination</h3>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">We manage all vendor relationships—from caterers to decorators, photographers to entertainers—ensuring everyone is aligned with the event timeline.</p>
+</div>
+</div>
+<div class="flex gap-6 md:gap-8 relative reveal">
+<div class="z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-primary text-white font-bold shadow-xl text-xl">4</div>
+<div class="flex-1 bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-800">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Setup & Execution</h3>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">On the big day, our team arrives early to oversee setup, manage the timeline, coordinate with vendors, and ensure everything runs smoothly from start to finish.</p>
+</div>
+</div>
+<div class="flex gap-6 md:gap-8 relative reveal">
+<div class="z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-gold text-slate-900 font-bold shadow-xl text-xl">5</div>
+<div class="flex-1 bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-800">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Post-Event Support</h3>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">We handle breakdown, vendor payments, and gather feedback to ensure continuous improvement. Your satisfaction is our ultimate goal.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="mb-24">
+<div class="bg-gradient-to-br from-primary to-primary-light rounded-3xl p-8 md:p-16 text-white relative overflow-hidden reveal">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-gold/20 rounded-full blur-3xl"></div>
+<div class="relative z-10 grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-3xl md:text-5xl font-black mb-6">Why Choose Dreams Unfold?</h2>
+<p class="text-white/80 text-lg mb-8 leading-relaxed">
+                Since 2018, we've been Indore's trusted partner for creating unforgettable celebrations. Our commitment to quality, creativity, and customer satisfaction sets us apart.
+            </p>
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+<i class="fas fa-check"></i>
+</div>
+<span class="font-semibold">500+ Successful Events</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+<i class="fas fa-check"></i>
+</div>
+<span class="font-semibold">4.9 Google Rating</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+<i class="fas fa-check"></i>
+</div>
+<span class="font-semibold">Expert Team of Professionals</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+<i class="fas fa-check"></i>
+</div>
+<span class="font-semibold">Budget-Friendly Packages</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+    <div class="image-hover rounded-2xl overflow-hidden shadow-2xl">
+        <img src="https://cdn.jsdelivr.net/gh/Kolparker/Dreams-unfold-events-indore@main/du15.webp" alt="Dreams Unfold Events Work" class="w-full h-48 object-cover" width="400" height="192" loading="lazy"/>
+    </div>
+    <div class="image-hover rounded-2xl overflow-hidden shadow-2xl mt-8">
+        <img src="https://cdn.jsdelivr.net/gh/Kolparker/Dreams-unfold-events-indore@main/du14.webp" alt="Dreams Unfold Events Portfolio" class="w-full h-48 object-cover" width="400" height="192" loading="lazy"/>
+    </div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="mb-24">
+<h2 class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-12 text-center reveal">Frequently Asked <span class="gradient-text">Questions</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-5xl mx-auto">
+    <div class="faq-item p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer hover:border-primary transition-colors reveal">
+        <div class="flex w-full items-center justify-between text-left group">
+            <span class="font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">What services do you offer for weddings?</span>
+            <span class="material-symbols-outlined text-slate-400 faq-icon group-hover:text-primary">expand_more</span>
+        </div>
+        <div class="faq-answer text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            We offer complete turnkey wedding planning including mehendi, sangeet, wedding ceremony, and reception. Our services cover venue selection, decor design, vendor coordination, catering management, and on-site execution.
+        </div>
+    </div>
+    <div class="faq-item p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer hover:border-primary transition-colors reveal">
+        <div class="flex w-full items-center justify-between text-left group">
+            <span class="font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">How much advance notice do you need?</span>
+            <span class="material-symbols-outlined text-slate-400 faq-icon group-hover:text-primary">expand_more</span>
+        </div>
+        <div class="faq-answer text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            While we recommend booking 2-3 months in advance for weddings, we can accommodate shorter timelines depending on availability. For smaller events, 2-4 weeks notice is usually sufficient.
+        </div>
+    </div>
+    <div class="faq-item p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer hover:border-primary transition-colors reveal">
+        <div class="flex w-full items-center justify-between text-left group">
+            <span class="font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Do you work within specific budgets?</span>
+            <span class="material-symbols-outlined text-slate-400 faq-icon group-hover:text-primary">expand_more</span>
+        </div>
+        <div class="faq-answer text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            Absolutely! We offer flexible packages ranging from ₹50,000 to ₹5+ Lakhs. During our consultation, we discuss your budget and create a customized plan that maximizes value without compromising quality.
+        </div>
+    </div>
+    <div class="faq-item p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer hover:border-primary transition-colors reveal">
+        <div class="flex w-full items-center justify-between text-left group">
+            <span class="font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Can you handle destination weddings?</span>
+            <span class="material-symbols-outlined text-slate-400 faq-icon group-hover:text-primary">expand_more</span>
+        </div>
+        <div class="faq-answer text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            Yes, we organize destination weddings within and around Madhya Pradesh. Our team handles all logistics including venue booking, travel arrangements, and local vendor coordination.
+        </div>
+    </div>
+    <div class="faq-item p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer hover:border-primary transition-colors reveal">
+        <div class="flex w-full items-center justify-between text-left group">
+            <span class="font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">What areas in Indore do you serve?</span>
+            <span class="material-symbols-outlined text-slate-400 faq-icon group-hover:text-primary">expand_more</span>
+        </div>
+        <div class="faq-answer text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            We serve all areas of Indore including New Palasia, Vijay Nagar, Bhawarkuan, Rajendra Nagar, and surrounding regions. Our office is conveniently located in New Palasia.
+        </div>
+    </div>
+    <div class="faq-item p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer hover:border-primary transition-colors reveal">
+        <div class="flex w-full items-center justify-between text-left group">
+            <span class="font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Do you provide decoration only services?</span>
+            <span class="material-symbols-outlined text-slate-400 faq-icon group-hover:text-primary">expand_more</span>
+        </div>
+        <div class="faq-answer text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            Yes, we offer standalone decoration services for events. Whether you need stage setup, floral arrangements, or complete venue transformation, we can customize our services to your needs.
+        </div>
+    </div>
+    <div class="faq-item p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer hover:border-primary transition-colors reveal">
+        <div class="flex w-full items-center justify-between text-left group">
+            <span class="font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">How do I book your services?</span>
+            <span class="material-symbols-outlined text-slate-400 faq-icon group-hover:text-primary">expand_more</span>
+        </div>
+        <div class="faq-answer text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            Simply contact us via WhatsApp at +91 70008 22844, email us at dreamsunfoldevents@gmail.com, or fill out the inquiry form on our contact page. We'll respond within 4 hours to discuss your event.
+        </div>
+    </div>
+    <div class="faq-item p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer hover:border-primary transition-colors reveal">
+        <div class="flex w-full items-center justify-between text-left group">
+            <span class="font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">What is your cancellation policy?</span>
+            <span class="material-symbols-outlined text-slate-400 faq-icon group-hover:text-primary">expand_more</span>
+        </div>
+        <div class="faq-answer text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            We understand plans can change. Cancellations made 30 days prior receive a full refund minus a small processing fee. Closer to the event date, refunds are handled on a case-by-case basis considering vendor commitments.
+        </div>
+    </div>
+</div>
+</section>
+
+<section class="mb-12">
+<div class="bg-slate-900 rounded-3xl p-8 md:p-16 text-white relative overflow-hidden reveal">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary rounded-full blur-[100px] opacity-30"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-gold rounded-full blur-[100px] opacity-20"></div>
+<div class="relative z-10 text-center">
+<h2 class="text-3xl md:text-5xl font-black mb-6">Ready to Plan Your Dream Event?</h2>
+<p class="text-slate-300 text-lg mb-8 max-w-2xl mx-auto">
+                Contact Dreams Unfold Events today. Just decide the date and the rest will be handled by us!
+            </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<a href="contact.html" class="flex items-center justify-center gap-2 bg-white text-primary px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition-transform shadow-xl">
+                    Book Consultation <span class="material-symbols-outlined">calendar_today</span>
+</a>
+<a href="https://wa.me/917000822844" target="_blank" class="flex items-center justify-center gap-2 bg-[#25D366] text-white px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition-transform shadow-xl">
+                    WhatsApp Us <i class="fab fa-whatsapp text-xl"></i>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="bg-slate-950 py-16 text-slate-500 border-t border-white/5">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        
+        <div class="col-span-1 lg:col-span-2">
+            <div class="flex items-center gap-2 mb-6">
+                <div class="bg-primary p-1.5 rounded-lg text-white">
+                    <span class="material-symbols-outlined text-xl">event_seat</span>
+                </div>
+                <span class="text-xl font-black font-montserrat tracking-tight text-white">DREAMS<span class="text-primary">UNFOLD</span></span>
+            </div>
+            <p class="text-slate-400 max-w-sm mb-6 leading-relaxed">
+                Dreams Unfold Events is an efficient wedding planning and event management company based in New Palasia, Indore, operating since 2018. We specialize in turnkey wedding planning with creative, high-quality event execution.
+            </p>
+            <div class="flex gap-4">
+                <a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="https://www.google.com/search?q=dreams+unfold+events+indore+reviews" target="_blank"><i class="fab fa-google text-sm"></i></a>
+                <a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="mailto:dreamsunfoldevents@gmail.com"><i class="fas fa-envelope text-sm"></i></a>
+                <a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="https://wa.me/917000822844" target="_blank"><i class="fab fa-whatsapp text-sm"></i></a>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="font-bold text-lg mb-6 text-white uppercase tracking-widest text-xs">Quick Links</h3>
+            <ul class="space-y-4 text-sm text-slate-400">
+                <li><a class="hover:text-white transition-colors flex items-center gap-2" href="index.html"><i class="fas fa-chevron-right text-xs text-primary"></i> Home</a></li>
+                <li><a class="hover:text-white transition-colors flex items-center gap-2" href="portfolio.html"><i class="fas fa-chevron-right text-xs text-primary"></i> Portfolio</a></li>
+                <li><a class="hover:text-white transition-colors flex items-center gap-2" href="services.html"><i class="fas fa-chevron-right text-xs text-primary"></i> Services</a></li>
+                <li><a class="hover:text-white transition-colors flex items-center gap-2" href="contact.html"><i class="fas fa-chevron-right text-xs text-primary"></i> Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-bold text-lg mb-6 text-white uppercase tracking-widest text-xs">Contact Info</h3>
+            <ul class="space-y-4 text-sm text-slate-400">
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-map-marker-alt text-primary mt-1"></i>
+                    <span>56 Dukan St, Behind 56 Dukan<br/>11 Bungalow Colony, New Palasia<br/>Indore, Madhya Pradesh 452003</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <i class="fas fa-phone text-primary"></i>
+                    <span class="font-semibold">+91 70008 22844</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <i class="fas fa-envelope text-primary"></i>
+                    <span>dreamsunfoldevents@gmail.com</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <i class="fas fa-clock text-primary"></i>
+                    <span>Mon-Sun: 10am - 8pm</span>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="pt-8 border-t border-white/5 text-center text-xs flex flex-col md:flex-row justify-between items-center gap-4">
+        <span>© 2024 Dreams Unfold Events. All rights reserved.</span>
+    </div>
+</div>
+</footer>
+
+<a href="https://wa.me/917000822844" target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform z-50 animate-float">
+<i class="fab fa-whatsapp text-2xl"></i>
+</a>
+
+<script>
+    // Mobile Menu Logic
+    const mobToggle = document.getElementById('mob-toggle');
+    const mobClose = document.getElementById('mob-close');
+    const mobMenu = document.getElementById('mob-menu');
+    const mobLinks = document.querySelectorAll('.mob-link');
+
+    function openMenu() {
+        mobMenu.classList.remove('-translate-y-full');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+        mobMenu.classList.add('-translate-y-full');
+        document.body.style.overflow = '';
+    }
+
+    if(mobToggle) mobToggle.addEventListener('click', openMenu);
+    if(mobClose) mobClose.addEventListener('click', closeMenu);
+    mobLinks.forEach(link => link.addEventListener('click', closeMenu));
+
+    // Scroll Reveal Animation
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, { threshold: 0.1 });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // FAQ Accordion Logic
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+        item.addEventListener('click', () => {
+            faqItems.forEach(otherItem => {
+                if (otherItem !== item) {
+                    otherItem.classList.remove('open');
+                }
+            });
+            item.classList.toggle('open');
+        });
+    });
+</script>
+
+</body>
+</html>
